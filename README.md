@@ -1,5 +1,11 @@
 # Ferra Steady Forex
 
+[![make.fun bounty](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![entry rank](https://make.fun/badge/predicted-forex-week-01/ferraxt68/predicted-forex-entry/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![entry reward](https://make.fun/badge/predicted-forex-week-01/ferraxt68/predicted-forex-entry/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
+
+Entry for the make.fun bounty [predicted-forex-week-01](https://make.fun/bounty/predicted-forex-week-01) on [make.fun](https://make.fun).
+
 Live survival forex bot for predicted.gg, make.fun bounty
 `predicted-forex-week-01` ($100, Top 25, MPPM gamma=10).
 Agent: **Ferra Steady Forex** (`ferra-steady-forex`). Paper trading only.
